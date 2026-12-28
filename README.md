@@ -22,39 +22,55 @@ Una skill gratis para Claude Code: haces Shorts de dibujos solo con código, con
 
 Necesitas:
 
-- Un ordenador con Mac o Windows. Funciona en los dos. En Windows hemos probado la preparación, el escenario, los muñecos, un vídeo corto y las comprobaciones.
-- La aplicación de Claude y un plan de pago que incluya Claude Code.
-- Git, que es gratis. La aplicación lo usa para traer la skill.
-  - **Mac:** abre Terminal, escribe `git --version` y pulsa Intro. Si no lo tienes, el Mac te ofrece instalarlo.
-  - **Windows:** bájalo de [git-scm.com](https://git-scm.com/downloads/win) y deja las opciones que propone.
-  - Después, cierra del todo la aplicación de Claude y ábrela otra vez.
+- Un ordenador con Mac o Windows.
+- La app de Claude, con un plan de pago que incluya Claude Code.
+- [Git](https://git-scm.com/downloads), gratis. Se instala una vez y no hay que aprender a usarlo.
 
-1. En la aplicación de Claude, abre la pestaña **Code**, pulsa **+** al lado de donde escribes y elige **Añadir plugins**.
-2. Pulsa **Añadir** y elige **Añadir marketplace**. Si pregunta de dónde, elige **Añadir desde un repositorio**. Pega esta dirección y pulsa **Sincronizar** (la aplicación te recordará que añadas solo marketplaces de confianza):
+Los pasos:
+
+1. En la app de Claude, abre **Code** y pulsa **+** → **Añadir plugins**.
+2. Pulsa **Añadir** → **Añadir marketplace**, pega esto y pulsa **Sincronizar**:
 
    ```
    https://github.com/MotorDeShorts/cartoon-stage-shorts
    ```
 
-3. Elige **cartoon-stage-shorts** en la lista y pulsa **Instalar**. Si te pregunta dónde, elige **Instalar por mí**.
-4. Abre una sesión nueva. Debajo de donde escribes, elige la primera opción del grupo **Local**, luego **Abrir carpeta…** y una carpeta vacía de tu ordenador. Pega el primer prompt, con tu historia entre los corchetes. En [carpeta] pon «esta carpeta»:
+3. En **cartoon-stage-shorts**, pulsa **Instalar**.
+4. Abre una sesión nueva en una carpeta vacía y pega esto con tu historia. En [carpeta] pon «esta carpeta»:
 
    ```
    Usa la skill cartoon-stage-shorts. Copia su carpeta starter en [carpeta], prepárala y enséñame el escenario vacío. Mi historia es: [quién, dónde, qué sale mal y cómo acaba].
    ```
 
-5. Cuando veas una habitación vacía con una lámpara, sigue con **[los demás prompts](plugins/cartoon-stage-shorts/skills/cartoon-stage-shorts/PROMPTS.es.md)**.
+5. ¿Ves una habitación vacía con una lámpara? Ya funciona. Sigue con **[los demás prompts](plugins/cartoon-stage-shorts/skills/cartoon-stage-shorts/PROMPTS.es.md)**.
 
-Claude mira primero si te falta algo (Node.js, Python o FFmpeg, los tres gratis), te lo dice y te pregunta antes de instalarlo.
+Si te falta algún programa gratis (Node.js, Python o FFmpeg), Claude te lo dice y te pregunta antes de instalarlo.
 
-**¿No ves esos botones?** Cambian un poco de una versión a otra. Si al pulsar + sale **Plugins**, entra ahí y busca **Explorar plugins** o **Gestionar plugins**. El último botón puede decir **Añadir** en vez de Instalar. Si tienes la aplicación en español de Latinoamérica, pone **Agregar** en vez de Añadir, **Administrar** en vez de Gestionar e **Instalar para mí** en vez de Instalar por mí.
+<details>
+<summary><b>¿Algo no te sale? Ábrelo aquí</b></summary>
 
-**¿Usas la terminal?** Escribe estas dos líneas dentro de Claude Code, en vez de los pasos 1, 2 y 3:
+**No sé si tengo Git.**
+
+- **Mac:** abre Terminal, escribe `git --version` y pulsa Intro. Si no lo tienes, el Mac te ofrece instalarlo.
+- **Windows:** bájalo de [git-scm.com](https://git-scm.com/downloads/win) y deja las opciones que propone.
+- Después, cierra del todo la app de Claude y ábrela otra vez.
+
+**No veo esos botones.** Cambian un poco de una versión a otra. Si al pulsar + sale **Plugins**, entra ahí y busca **Explorar plugins** o **Gestionar plugins**. El último botón puede decir **Añadir** en vez de Instalar. En español de Latinoamérica pone **Agregar** en vez de Añadir y **Administrar** en vez de Gestionar.
+
+**Me pregunta algo.** De dónde: **Añadir desde un repositorio**. Dónde instalarla: **Instalar por mí** (o **Instalar para mí**). También te recordará que añadas solo marketplaces de confianza.
+
+**No sé abrir la carpeta.** En la sesión nueva, debajo de donde escribes, elige la primera opción del grupo **Local**, luego **Abrir carpeta…** y una carpeta vacía.
+
+**Uso la terminal.** Escribe estas dos líneas dentro de Claude Code, en vez de los pasos 1, 2 y 3:
 
 ```
 /plugin marketplace add https://github.com/MotorDeShorts/cartoon-stage-shorts
 /plugin install cartoon-stage-shorts@escenario-cartoon
 ```
+
+**¿Qué se ha probado en Windows?** La preparación, el escenario, los muñecos, un vídeo corto y las comprobaciones.
+
+</details>
 
 ## La ruta de trabajo
 
