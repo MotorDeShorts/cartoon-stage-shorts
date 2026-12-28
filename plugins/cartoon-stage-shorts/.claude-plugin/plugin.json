@@ -1,0 +1,7 @@
+{
+  "name": "cartoon-stage-shorts",
+  "version": "1.0.0",
+  "description": "Shorts verticales de dibujos hechos con código: personajes de aspecto plano, con contorno de tinta, en un mundo 3D con luz. Cinco pasos, prompts listos, pruebas y un escenario vacío que ya funciona. Con Remotion y three.js.",
+  "author": { "name": "Escenario Cartoon" },
+  "license": "MIT"
+}
