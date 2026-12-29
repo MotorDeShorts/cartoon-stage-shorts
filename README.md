@@ -1,34 +1,12 @@
 # Cartoon Stage Shorts
 
-Una skill gratis para Claude Code: haces Shorts de dibujos solo con código, con personajes de aspecto plano dentro de un mundo 3D con luz. Sin programa de dibujo y sin generador de vídeo.
+Una skill gratis para hacer Shorts de dibujos animados con Claude Code.
 
-### [EMPIEZA AQUÍ: instalar y pegar el primer prompt](#instalar)
-
-### [¿Ya la tienes instalada? Todos los prompts, para copiar](plugins/cartoon-stage-shorts/skills/cartoon-stage-shorts/PROMPTS.es.md)
-
-## Qué te llevas
-
-- **Todos los prompts del vídeo** en un solo archivo, para copiar y pegar.
-- **Un escenario vacío** que ya funciona: una habitación con una lámpara. El código que dibuja el contorno de tinta y pinta madera, piedra y metal también viene.
-- **Un muñeco base, ya montado:** articulado, gris, sin ropa y con una cara sencilla. Luego lo cambias por el tuyo.
-- **Las reglas** en una página, y una lista de 19 preguntas que cada plano tiene que pasar.
-- **Seis pruebas ya hechas**: choques, cámara, movimiento, personajes quietos, color del suelo y comparación con tu referencia.
-- **Tres hojas vacías**: la tabla del Short, los gestos y tus notas.
-
-## Elige el estilo
-
-- **Tienes Shorts que te gustan:** guárdalos en una carpeta. El paso 1 los mide. Comprueba que son del estilo que buscas, no Shorts tuyos antiguos.
-- **No tienes ninguno:** en el prompt 1, cambia las tres primeras frases por esta: «No tengo Shorts de referencia: usa los números de reference/STYLE_NUMBERS.md».
+**[¿Ya la tienes instalada? Aquí están los prompts del vídeo, para copiar](plugins/cartoon-stage-shorts/skills/cartoon-stage-shorts/PROMPTS.es.md)**
 
 ## Instalar
 
-Necesitas:
-
-- Un ordenador con Mac o Windows.
-- La app de Claude, con un plan de pago que incluya Claude Code.
-- [Git](https://git-scm.com/downloads), gratis. Se instala una vez y no hay que aprender a usarlo.
-
-Los pasos:
+Necesitas un ordenador con Mac o Windows, la app de Claude con un plan de pago que incluya Claude Code, y [Git](https://git-scm.com/downloads), que es gratis.
 
 1. En la app de Claude, abre **Code** y pulsa **+** → **Añadir plugins**.
 2. Pulsa **Añadir** → **Añadir marketplace**, pega esto y pulsa **Sincronizar**:
@@ -38,10 +16,10 @@ Los pasos:
    ```
 
 3. En **cartoon-stage-shorts**, pulsa **Instalar**.
-4. Abre una sesión nueva en una carpeta vacía y pega esto con tu historia. En [carpeta] pon «esta carpeta»:
+4. Abre una sesión nueva en una carpeta vacía y pega esto, con tu historia al final:
 
    ```
-   Usa la skill cartoon-stage-shorts. Copia su carpeta starter en [carpeta], prepárala y enséñame el escenario vacío. Mi historia es: [quién, dónde, qué sale mal y cómo acaba].
+   Usa la skill cartoon-stage-shorts. Copia su carpeta starter en esta carpeta, prepárala y enséñame el escenario vacío. Mi historia es: [quién, dónde, qué sale mal y cómo acaba].
    ```
 
 5. ¿Ves una habitación vacía con una lámpara? Ya funciona. Sigue con **[los demás prompts](plugins/cartoon-stage-shorts/skills/cartoon-stage-shorts/PROMPTS.es.md)**.
@@ -74,7 +52,30 @@ Si te falta algún programa gratis (Node.js, Python o FFmpeg), Claude te lo dice
 
 </details>
 
-## La ruta de trabajo
+<details>
+<summary><b>Qué te llevas</b></summary>
+
+Una skill gratis para Claude Code: haces Shorts de dibujos solo con código, con personajes de aspecto plano dentro de un mundo 3D con luz. Sin programa de dibujo y sin generador de vídeo.
+
+- **Todos los prompts del vídeo** en un solo archivo, para copiar y pegar.
+- **Un escenario vacío** que ya funciona: una habitación con una lámpara. El código que dibuja el contorno de tinta y pinta madera, piedra y metal también viene.
+- **Un muñeco base, ya montado:** articulado, gris, sin ropa y con una cara sencilla. Luego lo cambias por el tuyo.
+- **Las reglas** en una página, y una lista de 19 preguntas que cada plano tiene que pasar.
+- **Seis pruebas ya hechas**: choques, cámara, movimiento, personajes quietos, color del suelo y comparación con tu referencia.
+- **Tres hojas vacías**: la tabla del Short, los gestos y tus notas.
+
+</details>
+
+<details>
+<summary><b>¿Tienes Shorts que te gustan, o ninguno?</b></summary>
+
+- **Tienes Shorts que te gustan:** guárdalos en una carpeta. El paso 1 los mide. Comprueba que son del estilo que buscas, no Shorts tuyos antiguos.
+- **No tienes ninguno:** en el prompt 1, cambia las tres primeras frases por esta: «No tengo Shorts de referencia: usa los números de reference/STYLE_NUMBERS.md».
+
+</details>
+
+<details>
+<summary><b>La ruta de trabajo</b></summary>
 
 | Paso | Qué haces | Qué ves al terminar |
 |---|---|---|
@@ -86,7 +87,10 @@ Si te falta algún programa gratis (Node.js, Python o FFmpeg), Claude te lo dice
 
 Al final, el sonido y el vídeo completo. No pases al siguiente prompt hasta que te convenza la imagen.
 
-## Léelo antes de empezar
+</details>
+
+<details>
+<summary><b>Léelo antes de empezar</b></summary>
 
 - No es un botón mágico. Cada plano necesita varias vueltas, y hay que mirar cada una.
 - No trae voz, música, sonidos ni personajes terminados.
@@ -95,5 +99,7 @@ Al final, el sonido y el vídeo completo. No pases al siguiente prompt hasta que
 - Claude Code es de pago. La skill, no. Las piezas que descarga son gratis para particulares y empresas pequeñas.
 - No promete visitas ni dinero.
 - Aprende cómo están hechos los Shorts que midas. No copies sus personajes, sus frases ni sus escenas.
+
+</details>
 
 Licencia MIT, a partir de un proyecto abierto de otro autor: [LICENSE](LICENSE), [NOTICE.md](NOTICE.md) y [CREDITS.md](CREDITS.md).
