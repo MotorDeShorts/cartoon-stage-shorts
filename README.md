@@ -4,6 +4,8 @@ Una skill gratis para Claude Code: haces Shorts de dibujos solo con código, con
 
 ### [EMPIEZA AQUÍ: instalar y pegar el primer prompt](#instalar)
 
+### [¿Ya la tienes instalada? Todos los prompts, para copiar](plugins/cartoon-stage-shorts/skills/cartoon-stage-shorts/PROMPTS.es.md)
+
 ## Qué te llevas
 
 - **Todos los prompts del vídeo** en un solo archivo, para copiar y pegar.
