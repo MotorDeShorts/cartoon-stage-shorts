@@ -1,21 +1,27 @@
 # Los prompts
 
-Copia, cambia lo que va entre [corchetes] y pega. De uno en uno y en este orden.
+Son los del vídeo, en el mismo orden. Copia uno, cambia lo que va entre [corchetes] por lo tuyo y pégalo. Mira lo que sale antes de pasar al siguiente.
 
 ## 0. Empezar
 
+Prepara todo y te enseña el escenario vacío. Cuéntale aquí tu historia.
+
 ```text
-Usa la skill cartoon-stage-shorts. Copia su carpeta starter en
-[carpeta], prepárala y enséñame el escenario vacío. Mi historia es:
-[quién, dónde, qué sale mal y cómo acaba].
+Usa la skill cartoon-stage-shorts. Copia su carpeta starter en [una
+carpeta vacía], prepárala y enséñame el escenario vacío. Mi historia es:
+[dos mineros y un canario: el pájaro se desmaya, uno se ríe y el otro
+quiere correr; lo reaniman con una jaula que lleva su botella de
+oxígeno].
 ```
 
 ## 1. Medir tus Shorts
 
+Mide los Shorts que te gustan y pasa tu historia a una tabla, plano a plano.
+
 ```text
-En [carpeta] hay [número] Shorts que me gustan. Mira fotogramas enteros
-y mide: qué tamaño tienen los personajes, cuánta luz y color hay, cómo
-de oscuras son las sombras, cada cuánto cambia algo y cómo se mueve la
+En [referencias] hay [3] Shorts que me gustan. Mira fotogramas enteros y
+mide: qué tamaño tienen los personajes, cuánta luz y color hay, cómo de
+oscuras son las sombras, cada cuánto cambia algo y cómo se mueve la
 cámara. Ponlo en una sola tabla. Después pasa mi historia a
 templates/SHEET.md, una fila por plano, con la palabra en la que ocurre
 cada cosa. No copies sus personajes, sus frases ni sus escenas.
@@ -23,23 +29,40 @@ cada cosa. No copies sus personajes, sus frases ni sus escenas.
 
 ## 2. Hacer el mundo
 
+Construye tu sitio, todavía sin personajes.
+
 ```text
-Construye [el sitio] en world.ts, pieza a pieza, con funciones pequeñas.
-Que no haya dos piezas iguales. Enséñame cuatro imágenes desde la misma
-cámara: solo las formas, en arcilla lisa, pintado y con luz. La luz sale
-[del farol del techo]. Todavía sin personajes.
+Construye [una galería de mina] en world.ts, pieza a pieza, con
+funciones pequeñas. Que no haya dos piezas iguales. Enséñame cuatro
+imágenes desde la misma cámara: solo las formas, en arcilla lisa,
+pintado y con luz. La luz sale [del farol del techo]. Todavía sin
+personajes.
+```
+
+## 2b. Arreglar la luz
+
+Solo si la luz se ve plana.
+
+```text
+La luz se ve plana. Antes de cambiar nada, pon nuestro fotograma al lado
+de la referencia y dime qué hacen ellos que nosotros no, con números.
+Luego haz eso.
 ```
 
 ## 3. Hacer los personajes
 
+Crea tus personajes, para que se distingan solo por la forma.
+
 ```text
-Diseña a [dos personajes] en cast.ts. Quiero distinguirlos solo por la
+Diseña a [dos mineros] en cast.ts. Quiero distinguirlos solo por la
 forma. [El primero: bigote grande, muy seguro de sí mismo. El segundo:
 más bajo, con pañuelo y asustado.] Enséñame a los dos de pie, sus caras
 de [tranquilo, asustado y orgulloso], y a uno dándose la vuelta.
 ```
 
 ## 3b. Animar el primer plano
+
+Pone a actuar a los dos en el primer plano. (Este no sale entero en el vídeo.)
 
 ```text
 Ahora el primer plano. [El primero] quiere [esto]. [El segundo] quiere
@@ -49,6 +72,8 @@ templates/DIRECTION.md antes de animarlo.
 ```
 
 ## 4. Uno hace y otro revisa
+
+Un agente trabaja y otro, que no sabe tus motivos, busca los fallos.
 
 ```text
 Abre un segundo agente. Dale solo el vídeo, la tabla y el fotograma de
@@ -61,6 +86,8 @@ otra.
 
 ## 5. Cada fallo, una prueba
 
+Convierte cada fallo en una prueba, para que no vuelva.
+
 ```text
 Mi nota: «[la mano atraviesa la jaula]». Apúntala en NOTES.md con mis
 palabras y un número. Arréglala. Después añade una prueba que la habría
@@ -69,6 +96,8 @@ pásala en todos los planos a partir de ahora.
 ```
 
 ## 6. Sonido y vídeo final
+
+Pone los sonidos y saca el vídeo terminado. (Este no sale entero en el vídeo.)
 
 ```text
 Haz la lista de los sonidos que necesita este Short y en qué fotograma
@@ -97,15 +126,5 @@ Si no tienes Shorts guardados, en el prompt 1 cambia las tres primeras frases po
 No tengo Shorts de referencia: usa los números de
 reference/STYLE_NUMBERS.md.
 ```
-
-Si la luz se ve plana, pega esto:
-
-```text
-La luz se ve plana. Antes de cambiar nada, pon nuestro fotograma al lado
-de la referencia y dime qué hacen ellos que nosotros no, con números.
-Luego haz eso.
-```
-
-Pon la imagen nueva al lado de la referencia. ¿Se parece más que antes?
 
 </details>
