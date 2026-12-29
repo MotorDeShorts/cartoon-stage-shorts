@@ -27,6 +27,32 @@ templates/SHEET.md, una fila por plano, con la palabra en la que ocurre
 cada cosa. No copies sus personajes, sus frases ni sus escenas.
 ```
 
+## 1b. Hacer la voz
+
+Copia esto y pégalo. Claude hace la voz y saca en qué segundo se dice cada palabra. Tú solo entras en tu cuenta de ElevenLabs y dices que sí al precio, que se paga con tus créditos. **¿Tu Short no lleva voz? Sáltatelo.** (Este no sale en el vídeo.)
+
+```text
+Haz tú la voz de mi Short con ElevenLabs. El texto es el de
+mi historia: sácalo de la tabla que hicimos y enséñamelo antes.
+
+1. Si en esta carpeta ya hay un audio con ese texto, úsalo y pasa al
+   punto 4.
+2. Si ElevenLabs no está conectado, conéctalo tú con su servidor MCP
+   oficial, https://api.elevenlabs.io/v1/mcp, y dime paso a paso qué
+   pulso para entrar en mi cuenta. Si hay que reiniciar la sesión,
+   avísame. No me pidas claves ni contraseñas.
+3. Elige una voz que pegue con el texto. Dime cuál es, cuántos créditos
+   cuesta y si mi plan me deja usarla en YouTube, y espera mi sí. Haz
+   una sola toma, descárgala y guárdala en esta carpeta como voice.mp3.
+   Si no puedes descargarla, dime qué botón pulso.
+4. Claude Code no puede escuchar audio por sí solo, así que instala una
+   herramienta gratuita de voz a texto que funcione en este ordenador.
+   Transcribe el audio, corrige con mi texto las palabras que oiga mal y
+   guarda en src/words.ts el inicio y el final de cada palabra.
+5. Enséñame la lista de palabras con su segundo y para. Desde ahora,
+   cada plano y cada subtítulo tienen que cuadrar con ella.
+```
+
 ## 2. Hacer el mundo
 
 Construye tu sitio, todavía sin personajes.
