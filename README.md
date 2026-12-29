@@ -8,8 +8,8 @@ Una skill gratis para hacer Shorts de dibujos animados con Claude Code.
 
 Necesitas un ordenador con Mac o Windows, la app de Claude con un plan de pago que incluya Claude Code, y [Git](https://git-scm.com/downloads), que es gratis.
 
-1. En la app de Claude, abre **Code** y pulsa **+** → **Añadir plugins**.
-2. Pulsa **Añadir** → **Añadir marketplace**, pega esto y pulsa **Sincronizar**:
+1. En la app de Claude, abre **Code** y pulsa **+** → **Plugins** → **Administrar plugins**. Si no te sale, pulsa **+** → **Añadir plugins**.
+2. Arriba a la derecha, pulsa **Agregar** → **Agregar marketplace** → **Agregar desde un repositorio**. Pega esto y pulsa **Sincronizar**:
 
    ```
    https://github.com/MotorDeShorts/cartoon-stage-shorts
@@ -35,9 +35,9 @@ Si te falta algún programa gratis (Node.js, Python o FFmpeg), Claude te lo dice
 - **Windows:** bájalo de [git-scm.com](https://git-scm.com/downloads/win) y deja las opciones que propone.
 - Después, cierra del todo la app de Claude y ábrela otra vez.
 
-**No veo esos botones.** Cambian un poco de una versión a otra. Si al pulsar + sale **Plugins**, entra ahí y busca **Explorar plugins** o **Gestionar plugins**. El último botón puede decir **Añadir** en vez de Instalar. En español de Latinoamérica pone **Agregar** en vez de Añadir y **Administrar** en vez de Gestionar.
+**No veo esos botones.** Cambian un poco de una versión a otra. Según el idioma de tu app, puede poner **Añadir** en vez de Agregar y **Gestionar** en vez de Administrar. En vez de Administrar plugins puede salir **Explorar plugins**. El último botón puede decir **Agregar** o **Añadir** en vez de Instalar.
 
-**Me pregunta algo.** De dónde: **Añadir desde un repositorio**. Dónde instalarla: **Instalar por mí** (o **Instalar para mí**). También te recordará que añadas solo marketplaces de confianza.
+**Me pregunta algo.** Dónde instalarla: **Instalar por mí** (o **Instalar para mí**). También te recordará que añadas solo marketplaces de confianza.
 
 **No sé abrir la carpeta.** En la sesión nueva, debajo de donde escribes, elige la primera opción del grupo **Local**, luego **Abrir carpeta…** y una carpeta vacía.
 
